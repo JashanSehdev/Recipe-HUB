@@ -1,0 +1,9 @@
+
+.container {
+    margin: auto;
+    width: fit-content;
+}
+
+.container img {
+    height: 500px;
+}
